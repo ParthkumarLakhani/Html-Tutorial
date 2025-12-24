@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Images with html</title>
+  <style>
+    body{
+      background-color: #414141;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <img src="https://images.pexels.com/photos/29421578/pexels-photo-29421578.jpegs" width="500px"  alt="not found">
+
+  <picture>
+    <source media="(min-width: 650px)" srcset="https://images.pexels.com/photos/29421578/pexels-photo-29421578.jpeg" />
+    <source media="(min-width: 500px)" srcset="https://images.pexels.com/photos/29421578/pexels-photo-29421578.jpeg" />
+    <img src="https://images.pexels.com/photos/18096595/pexels-photo-18096595.jpeg" width="500px"  alt="not found">
+  </picture>
+
+
+
+  <!-- an image map generator -->
+
+  <img src="restaurant_1.jpeg" usemap="#image-map" >
+
+  <map name="image-map" >
+      <!-- <area target="" alt="" title="" href="" coords="155,41,69,16" shape="rect" > -->
+      <area target="" alt="" title="" href="http://google.com" coords="155,41,69,16" shape="rect" >
+  </map>
+
+
+</body>
+</html>
+
+<!-- 
+while ensure that image file name should not conatain spaces.
+
+we have already used image tag then outside and inside the picture tag with same image source then why picture tag is used here?
+The <picture> tag is used to provide multiple sources for an image, allowing the browser to choose the most appropriate one based on factors like screen size, resolution, or format support. In this case, even though the same image source is used both inside and outside the <picture> tag, the <picture> element is typically employed when you want to offer different versions of an image (e.g., WebP for supported browsers and JPEG for others) or different sizes for responsive design. Here, it serves as a demonstration of how to use the <picture> element, even if it doesn't provide additional functionality in this specific example.
+
+-->
