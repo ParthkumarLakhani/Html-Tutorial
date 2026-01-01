@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form One</title>
+  <style>
+    body{
+      background-color: black;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Form One</h1>
+
+  <form action="" method="GET" accept-charset="UTF-8" autocomplete="off" enctype="">
+
+    <label for="fName"> First Name</label> <br />
+    <input type="text" name="First Name" placeholder="Please Enter Your First Name..." id="fName"> <br />
+    <br />
+
+    <label for="lName"> Last Name</label> <br />
+    <input type="text" name="Last Name" placeholder="Please Enter Your Last Name..." id="lName">
+
+    <button type="submit">Pay</button>
+
+  </form>
+  
+</body>
+</html>
+
+
+<!-- Form are very important 
+The <form> HTML element represents a document section containing interactive controls for submitting information.
+An HTML form is used to collect user input. The user input is most often sent to a server for processing.
+
+Please check difference between get and post method
+  Notes on GET:
+    Appends the form data to the URL, in name/value pairs
+    NEVER use GET to send sensitive data! (the submitted form data is visible in the URL!)
+    The length of a URL is limited (2048 characters)
+    Useful for form submissions where a user wants to bookmark the result
+    GET is good for non-secure data, like query strings in Google
+
+  Notes on POST:
+    Appends the form data inside the body of the HTTP request (the submitted form data is not shown in the URL)
+    POST has no size limitations, and can be used to send large amounts of data.
+    Form submissions with POST cannot be bookmarked
+
+
+please check mdn docs about differenet types of input field and attributes
+
+
+-->
